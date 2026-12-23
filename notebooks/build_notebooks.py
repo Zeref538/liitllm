@@ -131,7 +131,7 @@ def prep_cells(smoke: bool = False):
 
     FIND_REPO,
 
-    "!pip install -q datasets tokenizers",
+    "!pip install -q datasets \"tokenizers>=0.20,<1\"",
 
     "# Which corpus actually preserved code-switching? Standard pipelines filter\n"
     "# it out, so this measures how much each one threw away — the answer is a\n"
