@@ -5,7 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LiitLLM: A Small Model That Speaks Taglish</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c12'/%3E%3Crect width='63' height='63' x='0.5' y='0.5' rx='13.5' fill='none' stroke='%238b5cf6' stroke-opacity='0.45'/%3E%3Ctext x='30' y='45' font-family='ui-monospace, Consolas, monospace' font-size='38' font-weight='700' text-anchor='middle' fill='%23e6edf3'%3Ez%3C/text%3E%3Ccircle cx='47' cy='42' r='4.5' fill='%238b5cf6'/%3E%3C/svg%3E">
-<meta name="description" content="Case study: every large web corpus filters code-switching out as noise. This one filters for it: a 32.8M-parameter Taglish language model trained from scratch, with a two-seed ablation proving the filter is what causes the code-switching.">
+<meta name="description" content="Case study: a 32.8M-parameter Taglish language model trained from scratch on the code-switched text other corpora throw out, checked with two seeds.">
+<link rel="canonical" href="https://zeref538.github.io/liitllm/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zeref538.github.io/liitllm/">
+<meta property="og:title" content="LiitLLM: A Small Model That Speaks Taglish">
+<meta property="og:description" content="Case study: a 32.8M-parameter Taglish language model trained from scratch on the code-switched text other corpora throw out, checked with two seeds.">
+<meta property="og:image" content="https://zeref538.github.io/liitllm/img/results.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="2025">
+<meta property="og:image:alt" content="Chart of LiitLLM results">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"LiitLLM: A Small Model That Speaks Taglish","description":"Case study: a 32.8M-parameter Taglish language model trained from scratch on the code-switched text other corpora throw out, checked with two seeds.","url":"https://zeref538.github.io/liitllm/","image":"https://zeref538.github.io/liitllm/img/results.png","inLanguage":"en","author":{"@type":"Person","name":"John Andrei Martinez","url":"https://johnandrei.vercel.app/"}}</script>
 <style>
   /* Self-hosted (SIL OFL, fonts/OFL.txt): no request to Google Fonts. */
   @font-face { font-family: "Schibsted Grotesk"; font-weight: 400; font-display: swap;
@@ -770,7 +781,7 @@
   </p>
 
   <figure class="doc-fig">
-    <a href="img/runs.png" class="fig-open"><img src="img/runs.png" alt="Table of all four training runs: English share, Tagalog share, Taglish pass rate and validation loss per seed" loading="lazy"></a>
+    <a href="img/runs.png" class="fig-open"><img src="img/runs.png" width="1308" height="514" alt="Table of all four training runs: English share, Tagalog share, Taglish pass rate and validation loss per seed" loading="lazy"></a>
     <figcaption>Drawn from the committed run results by <code>docs/make_figures.py</code>.</figcaption>
   </figure>
 
